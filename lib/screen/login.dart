@@ -17,7 +17,7 @@ class Login extends StatelessWidget {
             Icon(Icons.person_2_outlined, size: 85, color: Colors.greenAccent),
             SizedBox(height: 20),
             Text(
-              'Ciee, udah sampai login',
+              'Ciee, Chaerul Umam Maulana sudah sampai login',
               style: TextStyle(
                 fontSize: 30, color: Colors.black,
               ),
