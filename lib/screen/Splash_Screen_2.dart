@@ -72,7 +72,8 @@ class SplashScreen2 extends StatelessWidget {
             ),
             SizedBox(height: 20),
             Container(
-         
+            margin: EdgeInsets.only(left: 40, right: 40),
+            width: double.infinity,
               child: ElevatedButton(
                 onPressed: () {
                   Navigator.push(
@@ -87,7 +88,7 @@ class SplashScreen2 extends StatelessWidget {
                     borderRadius: BorderRadius.circular(30.0),
                   ),
                 ),
-                child: Text('Continue',
+                child: Text('Lanjut? okay boleh',
                 style: TextStyle(fontSize: 18.0, color: Colors.white),
                 ),
                 ),
