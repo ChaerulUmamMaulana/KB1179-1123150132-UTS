@@ -10,8 +10,9 @@ class Login extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: SingleChildScrollView(
+      body: Center(
         child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
           children: [
             Icon(Icons.person_2_outlined, size: 85, color: Colors.greenAccent),
             SizedBox(height: 20),
@@ -28,6 +29,7 @@ class Login extends StatelessWidget {
             ),
             SizedBox(height: 18),
             Container(
+              margin:EdgeInsets.only(left: 20, right: 20),
               child: TextField(
                 keyboardType: TextInputType.emailAddress,
                 decoration: InputDecoration(
