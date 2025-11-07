@@ -111,6 +111,21 @@ class Login extends StatelessWidget {
               ),
               Expanded(child: Divider(color: Colors.grey[300])),
           ],
+        ),
+        SizedBox(height: 10),
+        Container(
+          width: 500,
+          height: 40,
+          child: OutlinedButton.icon(
+            onPressed: () {},
+            icon: Icon(Icons.g_mobiledata, color: Colors.grey[800]),
+            label: Text('Login dengan Google', style: TextStyle(color: Colors.black)),
+            style: OutlinedButton.styleFrom(
+              padding: const EdgeInsets.symmetric(vertical: 12),
+              shape: RoundedRectangleBorder(borderRadius: BorderRadiusGeometry.circular(12)),
+              side: BorderSide(color: Colors.grey[300]!),
+            ),
+            ),
         )
           ],
         ),
