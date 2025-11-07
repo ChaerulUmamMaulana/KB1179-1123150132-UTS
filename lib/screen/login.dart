@@ -19,7 +19,7 @@ class Login extends StatelessWidget {
             Text(
               'Ciee, Chaerul Umam Maulana sudah sampai login',
               style: TextStyle(
-                fontSize: 30, color: Colors.black,
+                fontSize: 20, color: Colors.black,
               ),
             ),
             SizedBox(height: 4),
