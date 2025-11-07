@@ -18,7 +18,7 @@ class SplashScreen2 extends StatelessWidget {
                 shape: BoxShape.circle,
                 color: Colors.deepOrange,
                 image: DecorationImage(
-                  image: AssetImage('assets/image/images1.jpg'),
+                  image: AssetImage('assets/image/images2.jpg'),
                   fit: BoxFit.cover,
                 ),
               ),
