@@ -88,7 +88,7 @@ class SplashScreen3 extends StatelessWidget {
                     borderRadius: BorderRadius.circular(30.0),
                   ),
                 ),
-                child: Text('Continue',
+                child: Text('Yuk lanjut lagi Yuk',
                 style: TextStyle(fontSize: 18.0, color: Colors.white),
                 ),
                 ),
