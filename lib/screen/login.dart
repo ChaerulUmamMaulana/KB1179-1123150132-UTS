@@ -20,6 +20,30 @@ class Login extends StatelessWidget {
               style: TextStyle(
                 fontSize: 30, color: Colors.black,
               ),
+            ),
+            SizedBox(height: 4),
+            Text(
+              'Anda Login Dulu Yah Sebelum Masuk',
+              style: TextStyle(fontSize: 16.0, color: Colors.green),
+            ),
+            SizedBox(height: 18),
+            Container(
+              child: TextField(
+                keyboardType: TextInputType.emailAddress,
+                decoration: InputDecoration(
+                  labelText: "Email",
+                  hintText: "Masukan Email Anda",
+                  prefixIcon: Icon(Icons.email_outlined),
+                  enabledBorder: OutlineInputBorder(
+                    borderRadius: BorderRadius.circular(12.0),
+                    borderSide: BorderSide(color: Colors.blue, width: 2),
+                  ),
+                  focusedBorder: OutlineInputBorder(
+                    borderRadius: BorderRadius.circular(12.0),
+                    borderSide: BorderSide(color: Colors.blue, width: 2)
+                  )
+                ),
+              ),
             )
           ],
         ),
