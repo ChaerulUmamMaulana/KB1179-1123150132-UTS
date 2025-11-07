@@ -71,6 +71,9 @@ class SplashScreen1 extends StatelessWidget {
             ),
             SizedBox(height: 20),
             Container(
+              margin: EdgeInsets.only(left: 40, right: 40),
+              height: 40,
+              width: double.infinity,
               child: ElevatedButton(
                 onPressed: () {
                   Navigator.push(
