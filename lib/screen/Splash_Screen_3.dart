@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
-class SplashScreen1 extends StatelessWidget {
-  const SplashScreen1({super.key});
+class SplashScreen3 extends StatelessWidget {
+  const SplashScreen3({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -25,12 +25,12 @@ class SplashScreen1 extends StatelessWidget {
             ),
             SizedBox(height: 30),
             Text(
-              "Welcome",
+              "Every moment is a dream",
               style: TextStyle(fontSize: 40, fontWeight: FontWeight.bold),
             ),
             SizedBox(height: 20),
             Text(
-              "Forgot to bring your wallet when you are shopping?",
+              "And I chase time because time is money.",
               style: TextStyle(
                 fontSize: 20.0,
                 color: Colors.blueGrey[700],
